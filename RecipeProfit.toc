@@ -1,0 +1,10 @@
+## Interface: 16001
+## Title: Recipe Profit
+## Notes: Shows Auctionator-based crafting profit on recipe item tooltips.
+## Version: 0.0.0
+## Dependencies: Auctionator
+
+RecipeItems.lua
+Recipes.lua
+Profit.lua
+Tooltip.lua
